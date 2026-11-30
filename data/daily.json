@@ -1107,9 +1107,9 @@
   "impressions": 9899,
   "clicks": 134,
   "cost_rub": 1912.36,
-  "sessions": 151,
-  "bounce_x_sessions": 35.0,
-  "depth_x_sessions": 497.0,
+  "sessions": 150,
+  "bounce_x_sessions": 34.0,
+  "depth_x_sessions": 496.0,
   "duration_x_sessions": 23165.0,
   "carts": 4,
   "orders": 0,
@@ -1214,5 +1214,21 @@
   "instagram": 0,
   "calls": 0,
   "date": "2026-11-28"
+ },
+ {
+  "impressions": 7207,
+  "clicks": 91,
+  "cost_rub": 1758.37,
+  "sessions": 93,
+  "bounce_x_sessions": 15.0,
+  "depth_x_sessions": 250.0,
+  "duration_x_sessions": 9877.0,
+  "carts": 1,
+  "orders": 0,
+  "orders_revenue_rub": 0.0,
+  "telegram": 0,
+  "instagram": 0,
+  "calls": 0,
+  "date": "2026-11-29"
  }
 ]
