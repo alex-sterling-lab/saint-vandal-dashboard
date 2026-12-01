@@ -768,7 +768,7 @@
   "date": "2026-10-31"
  },
  {
-  "impressions": 28226,
+  "impressions": 28219,
   "clicks": 513,
   "cost_rub": 1689.07,
   "sessions": 500,
@@ -784,7 +784,7 @@
   "date": "2026-11-01"
  },
  {
-  "impressions": 22801,
+  "impressions": 22797,
   "clicks": 421,
   "cost_rub": 5742.88,
   "sessions": 408,
@@ -800,7 +800,7 @@
   "date": "2026-11-02"
  },
  {
-  "impressions": 22787,
+  "impressions": 22784,
   "clicks": 394,
   "cost_rub": 3128.69,
   "sessions": 389,
@@ -832,7 +832,7 @@
   "date": "2026-11-04"
  },
  {
-  "impressions": 19847,
+  "impressions": 19846,
   "clicks": 285,
   "cost_rub": 2018.38,
   "sessions": 282,
@@ -848,7 +848,7 @@
   "date": "2026-11-05"
  },
  {
-  "impressions": 25601,
+  "impressions": 25600,
   "clicks": 418,
   "cost_rub": 7962.67,
   "sessions": 405,
@@ -864,7 +864,7 @@
   "date": "2026-11-06"
  },
  {
-  "impressions": 16793,
+  "impressions": 16792,
   "clicks": 277,
   "cost_rub": 2140.25,
   "sessions": 274,
@@ -880,7 +880,7 @@
   "date": "2026-11-07"
  },
  {
-  "impressions": 16662,
+  "impressions": 16661,
   "clicks": 288,
   "cost_rub": 2544.35,
   "sessions": 270,
@@ -944,7 +944,7 @@
   "date": "2026-11-11"
  },
  {
-  "impressions": 9066,
+  "impressions": 9065,
   "clicks": 101,
   "cost_rub": 3397.27,
   "sessions": 109,
@@ -1120,7 +1120,7 @@
   "date": "2026-11-22"
  },
  {
-  "impressions": 6654,
+  "impressions": 6646,
   "clicks": 80,
   "cost_rub": 1040.37,
   "sessions": 87,
@@ -1230,5 +1230,21 @@
   "instagram": 0,
   "calls": 0,
   "date": "2026-11-29"
+ },
+ {
+  "impressions": 8012,
+  "clicks": 87,
+  "cost_rub": 1787.01,
+  "sessions": 101,
+  "bounce_x_sessions": 16.0,
+  "depth_x_sessions": 298.0,
+  "duration_x_sessions": 11711.0,
+  "carts": 10,
+  "orders": 0,
+  "orders_revenue_rub": 0.0,
+  "telegram": 0,
+  "instagram": 0,
+  "calls": 0,
+  "date": "2026-11-30"
  }
 ]
