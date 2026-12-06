@@ -1106,7 +1106,7 @@
  {
   "impressions": 9899,
   "clicks": 134,
-  "cost_rub": 1912.36,
+  "cost_rub": 4312.36,
   "sessions": 150,
   "bounce_x_sessions": 34.0,
   "depth_x_sessions": 496.0,
@@ -1139,14 +1139,14 @@
   "impressions": 6133,
   "clicks": 84,
   "cost_rub": 1332.79,
-  "sessions": 93,
-  "bounce_x_sessions": 17.0,
-  "depth_x_sessions": 292.0,
-  "duration_x_sessions": 11717.0,
+  "sessions": 94,
+  "bounce_x_sessions": 18.0,
+  "depth_x_sessions": 293.0,
+  "duration_x_sessions": 11724.0,
   "carts": 2,
-  "orders": 0,
+  "orders": 1,
   "orders_revenue_rub": 0.0,
-  "telegram": 5,
+  "telegram": 6,
   "instagram": 0,
   "calls": 0,
   "date": "2026-11-24"
@@ -1310,5 +1310,21 @@
   "instagram": 0,
   "calls": 0,
   "date": "2026-12-04"
+ },
+ {
+  "impressions": 5459,
+  "clicks": 88,
+  "cost_rub": 6766.12,
+  "sessions": 89,
+  "bounce_x_sessions": 19.0,
+  "depth_x_sessions": 308.0,
+  "duration_x_sessions": 12628.0,
+  "carts": 6,
+  "orders": 1,
+  "orders_revenue_rub": 7000.0,
+  "telegram": 1,
+  "instagram": 2,
+  "calls": 0,
+  "date": "2026-12-05"
  }
 ]
