@@ -768,7 +768,7 @@
   "date": "2026-10-31"
  },
  {
-  "impressions": 28219,
+  "impressions": 28217,
   "clicks": 513,
   "cost_rub": 1689.07,
   "sessions": 500,
@@ -800,7 +800,7 @@
   "date": "2026-11-02"
  },
  {
-  "impressions": 22783,
+  "impressions": 22780,
   "clicks": 394,
   "cost_rub": 3128.69,
   "sessions": 389,
@@ -816,7 +816,7 @@
   "date": "2026-11-03"
  },
  {
-  "impressions": 17501,
+  "impressions": 17499,
   "clicks": 316,
   "cost_rub": 3086.79,
   "sessions": 306,
@@ -832,7 +832,7 @@
   "date": "2026-11-04"
  },
  {
-  "impressions": 19846,
+  "impressions": 19844,
   "clicks": 285,
   "cost_rub": 2018.38,
   "sessions": 282,
@@ -880,7 +880,7 @@
   "date": "2026-11-07"
  },
  {
-  "impressions": 16661,
+  "impressions": 16656,
   "clicks": 288,
   "cost_rub": 2544.35,
   "sessions": 270,
@@ -1106,7 +1106,7 @@
  {
   "impressions": 9899,
   "clicks": 134,
-  "cost_rub": 4312.36,
+  "cost_rub": 6112.36,
   "sessions": 150,
   "bounce_x_sessions": 34.0,
   "depth_x_sessions": 496.0,
@@ -1283,10 +1283,10 @@
   "impressions": 4390,
   "clicks": 65,
   "cost_rub": 1594.63,
-  "sessions": 75,
+  "sessions": 74,
   "bounce_x_sessions": 18.0,
-  "depth_x_sessions": 230.0,
-  "duration_x_sessions": 9276.0,
+  "depth_x_sessions": 229.0,
+  "duration_x_sessions": 9195.0,
   "carts": 4,
   "orders": 1,
   "orders_revenue_rub": 11000.0,
@@ -1300,9 +1300,9 @@
   "clicks": 72,
   "cost_rub": 1732.38,
   "sessions": 77,
-  "bounce_x_sessions": 12.0,
-  "depth_x_sessions": 272.0,
-  "duration_x_sessions": 9677.0,
+  "bounce_x_sessions": 11.0,
+  "depth_x_sessions": 278.0,
+  "duration_x_sessions": 10400.0,
   "carts": 2,
   "orders": 1,
   "orders_revenue_rub": 11000.0,
@@ -1315,10 +1315,10 @@
   "impressions": 5459,
   "clicks": 88,
   "cost_rub": 6766.12,
-  "sessions": 89,
+  "sessions": 90,
   "bounce_x_sessions": 19.0,
-  "depth_x_sessions": 308.0,
-  "duration_x_sessions": 12628.0,
+  "depth_x_sessions": 309.0,
+  "duration_x_sessions": 12643.0,
   "carts": 6,
   "orders": 1,
   "orders_revenue_rub": 7000.0,
@@ -1326,5 +1326,53 @@
   "instagram": 2,
   "calls": 0,
   "date": "2026-12-05"
+ },
+ {
+  "impressions": 8017,
+  "clicks": 111,
+  "cost_rub": 2496.88,
+  "sessions": 114,
+  "bounce_x_sessions": 22.0,
+  "depth_x_sessions": 404.0,
+  "duration_x_sessions": 12844.0,
+  "carts": 3,
+  "orders": 0,
+  "orders_revenue_rub": 0.0,
+  "telegram": 6,
+  "instagram": 0,
+  "calls": 0,
+  "date": "2026-12-06"
+ },
+ {
+  "impressions": 5066,
+  "clicks": 52,
+  "cost_rub": 885.65,
+  "sessions": 65,
+  "bounce_x_sessions": 13.0,
+  "depth_x_sessions": 207.0,
+  "duration_x_sessions": 7996.0,
+  "carts": 3,
+  "orders": 0,
+  "orders_revenue_rub": 0.0,
+  "telegram": 0,
+  "instagram": 0,
+  "calls": 0,
+  "date": "2026-12-07"
+ },
+ {
+  "impressions": 5187,
+  "clicks": 62,
+  "cost_rub": 1529.25,
+  "sessions": 64,
+  "bounce_x_sessions": 8.0,
+  "depth_x_sessions": 201.0,
+  "duration_x_sessions": 10136.0,
+  "carts": 4,
+  "orders": 0,
+  "orders_revenue_rub": 0.0,
+  "telegram": 0,
+  "instagram": 0,
+  "calls": 0,
+  "date": "2026-12-08"
  }
 ]
