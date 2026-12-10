@@ -45,8 +45,8 @@
           "impressions": 2434,
           "clicks": 54,
           "ctr_pct": 2.218570254724733,
-          "cost_rub": 4800.0,
-          "cpc_rub": 88.89,
+          "cost_rub": 7200.0,
+          "cpc_rub": 133.33,
           "sessions": 84,
           "users": 63,
           "bounce_rate": 0.11904761900000001,
@@ -59,10 +59,10 @@
           "calls": 0,
           "messenger": 1,
           "orders_revenue_rub": 7000.0,
-          "cost_per_cart_rub": 685.71,
-          "cost_per_order_rub": 4800.0,
-          "drr_pct": 68.57,
-          "roas": 1.46
+          "cost_per_cart_rub": 1028.57,
+          "cost_per_order_rub": 7200.0,
+          "drr_pct": 102.86,
+          "roas": 0.97
         },
         {
           "campaign": "МК рос бренды. За конв ",
@@ -174,7 +174,7 @@
         "type": "TOTAL",
         "impressions": 46304,
         "clicks": 588,
-        "cost_rub": 21503.44,
+        "cost_rub": 23903.44,
         "sessions": 638,
         "users": 559,
         "carts": 40,
@@ -188,11 +188,11 @@
         "pages_per_session": 3.539184954122257,
         "avg_session_duration": 137.1238244497649,
         "ctr_pct": 1.2698686938493435,
-        "cpc_rub": 36.57,
-        "cost_per_cart_rub": 537.59,
-        "cost_per_order_rub": 3583.91,
-        "drr_pct": 39.82,
-        "roas": 2.51
+        "cpc_rub": 40.65,
+        "cost_per_cart_rub": 597.59,
+        "cost_per_order_rub": 3983.91,
+        "drr_pct": 44.27,
+        "roas": 2.26
       }
     },
     {
