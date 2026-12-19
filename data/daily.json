@@ -1518,5 +1518,21 @@
   "instagram": 0,
   "calls": 0,
   "date": "2026-12-17"
+ },
+ {
+  "impressions": 4807,
+  "clicks": 81,
+  "cost_rub": 1810.5,
+  "sessions": 83,
+  "bounce_x_sessions": 12.0,
+  "depth_x_sessions": 230.0,
+  "duration_x_sessions": 12426.0,
+  "carts": 0,
+  "orders": 0,
+  "orders_revenue_rub": 0.0,
+  "telegram": 0,
+  "instagram": 0,
+  "calls": 0,
+  "date": "2026-12-18"
  }
 ]
